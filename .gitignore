@@ -1,0 +1,29 @@
+# Dependencies
+node_modules/
+.pnpm-store/
+
+# Build outputs
+dist/
+dist-electron/
+release/
+build/
+android/app/build/
+android/.gradle/
+android/local.properties
+
+# Env & local secrets
+.env
+.env.local
+.env.*.local
+
+# OS / Editor
+.DS_Store
+*.log
+*.tmp
+*.db
+*.dsbak
+.vscode/
+.idea/
+
+# Private planning / internal docs (kept locally, excluded from public repo)
+docs/

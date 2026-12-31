@@ -1,0 +1,13 @@
+# Default repository owners
+* @Ronii-web @Tamal1124
+
+# Area ownership for smooth 2-person code reviews
+/src/db/ @Ronii-web @Tamal1124
+/src/services/ @Ronii-web @Tamal1124
+/supabase/ @Ronii-web @Tamal1124
+/src/components/charts/ @Ronii-web @Tamal1124
+
+/src/pages/ @Tamal1124 @Ronii-web
+/src/components/ @Tamal1124 @Ronii-web
+/src/i18n/ @Tamal1124 @Ronii-web
+/electron/ @Tamal1124 @Ronii-web
