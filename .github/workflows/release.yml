@@ -22,7 +22,7 @@ jobs:
       - run: npm test
       - run: npm run build
       - run: cd dist && zip -r ../dokan-save-web-offline.zip .
-      - uses: actions/upload-artifact@v4
+      - uses: actions/upload-artifact@v7
         with:
           name: dokan-save-web-offline
           path: dokan-save-web-offline.zip
@@ -40,7 +40,7 @@ jobs:
       - run: npm run build
       - run: npm install --no-save electron@34 electron-builder@25
       - run: npx electron-builder --win nsis --publish never
-      - uses: actions/upload-artifact@v4
+      - uses: actions/upload-artifact@v7
         with:
           name: dokan-save-windows-exe
           path: release/*.exe
@@ -58,7 +58,7 @@ jobs:
       - run: npm run build
       - run: npm install --no-save electron@34 electron-builder@25
       - run: npx electron-builder --linux AppImage deb --publish never
-      - uses: actions/upload-artifact@v4
+      - uses: actions/upload-artifact@v7
         with:
           name: dokan-save-linux
           path: |
@@ -87,7 +87,7 @@ jobs:
           npx cap sync android
       - run: cd android && chmod +x gradlew && ./gradlew assembleDebug
       - run: cp android/app/build/outputs/apk/debug/app-debug.apk dokan-save-android.apk
-      - uses: actions/upload-artifact@v4
+      - uses: actions/upload-artifact@v7
         with:
           name: dokan-save-android-apk
           path: dokan-save-android.apk
