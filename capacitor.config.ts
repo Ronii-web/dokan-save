@@ -7,6 +7,10 @@ const config: CapacitorConfig = {
   server: {
     androidScheme: 'https',
   },
+  android: {
+    adjustMarginsForEdgeToEdge: 'force',
+    backgroundColor: '#f8fafc',
+  },
 };
 
 export default config;

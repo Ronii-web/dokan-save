@@ -1,7 +1,7 @@
 {
   "name": "dokan-save",
   "private": true,
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Offline-first shop & supply warehouse management app (Android, Windows, Linux) with custom topics, live charts, 3 languages (EN/BN/HI), and daily encrypted cloud backup.",
   "homepage": "https://ronii-web.github.io/dokan-save/",
   "author": {

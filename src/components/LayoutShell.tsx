@@ -153,7 +153,7 @@ export const LayoutShell: React.FC<{ children: React.ReactNode }> = ({ children 
 
       {/* Main Content */}
       <div className="flex min-w-0 flex-1 flex-col">
-        <header className="sticky top-0 z-20 flex flex-wrap items-center justify-between gap-2 border-b border-slate-200 bg-white/95 px-4 py-3 backdrop-blur md:px-6">
+        <header className="sticky top-0 z-20 flex flex-wrap items-center justify-between gap-2 border-b border-slate-200 bg-white/95 px-4 pb-3 pt-[calc(0.75rem+env(safe-area-inset-top,0px))] backdrop-blur md:px-6">
           <div className="flex min-w-0 flex-1 items-center gap-2">
             <div className="flex h-8 w-8 items-center justify-center rounded-lg bg-teal-700 text-white md:hidden">
               <Warehouse className="h-4 w-4" />
@@ -197,7 +197,7 @@ export const LayoutShell: React.FC<{ children: React.ReactNode }> = ({ children 
             <button
               type="button"
               onClick={() => openMovementModal('stock_in')}
-              className="inline-flex items-center gap-1.5 rounded-xl bg-teal-700 px-3 py-2 text-xs font-semibold text-white shadow-sm hover:bg-teal-800 sm:text-sm"
+              className="inline-flex h-10 min-w-[40px] items-center justify-center gap-1.5 rounded-xl bg-teal-700 px-3 py-2 text-xs font-semibold text-white shadow-sm hover:bg-teal-800 sm:text-sm"
             >
               <ArrowDownLeft className="h-4 w-4" />
               <span className="hidden sm:inline">{t.stockIn}</span>
@@ -205,7 +205,7 @@ export const LayoutShell: React.FC<{ children: React.ReactNode }> = ({ children 
             <button
               type="button"
               onClick={() => openMovementModal('stock_out')}
-              className="inline-flex items-center gap-1.5 rounded-xl bg-amber-600 px-3 py-2 text-xs font-semibold text-white shadow-sm hover:bg-amber-700 sm:text-sm"
+              className="inline-flex h-10 min-w-[40px] items-center justify-center gap-1.5 rounded-xl bg-amber-600 px-3 py-2 text-xs font-semibold text-white shadow-sm hover:bg-amber-700 sm:text-sm"
             >
               <ArrowUpRight className="h-4 w-4" />
               <span className="hidden sm:inline">{t.stockOut}</span>
@@ -213,11 +213,11 @@ export const LayoutShell: React.FC<{ children: React.ReactNode }> = ({ children 
           </div>
         </header>
 
-        <main className="flex-1 px-4 pb-24 pt-5 md:px-6 md:pb-8">{children}</main>
+        <main className="flex-1 px-4 pb-[calc(5.5rem+env(safe-area-inset-bottom,0px))] pt-5 md:px-6 md:pb-8">{children}</main>
       </div>
 
       {/* Mobile Bottom Navigation */}
-      <nav className="fixed bottom-0 left-0 right-0 z-20 flex items-center justify-around border-t border-slate-200 bg-white px-1 py-1.5 shadow-lg md:hidden">
+      <nav className="fixed bottom-0 left-0 right-0 z-20 flex items-center justify-around border-t border-slate-200 bg-white px-1 pb-[calc(0.375rem+env(safe-area-inset-bottom,0px))] pt-1.5 shadow-lg md:hidden">
         {navItems.slice(0, 5).concat([navItems[6]]).map((item) => {
           const active = activeTab === item.id;
           return (
@@ -225,7 +225,7 @@ export const LayoutShell: React.FC<{ children: React.ReactNode }> = ({ children 
               key={item.id}
               type="button"
               onClick={() => setActiveTab(item.id)}
-              className={`flex flex-col items-center gap-0.5 rounded-xl px-2 py-1 text-[10px] font-semibold ${
+              className={`flex min-h-[48px] min-w-0 flex-1 flex-col items-center justify-center gap-0.5 rounded-xl px-1 py-1 text-[10px] font-semibold ${
                 active ? 'text-teal-700' : 'text-slate-500'
               }`}
             >
@@ -239,7 +239,7 @@ export const LayoutShell: React.FC<{ children: React.ReactNode }> = ({ children 
       {/* Toast */}
       {toast ? (
         <div
-          className={`fixed bottom-20 left-1/2 z-50 -translate-x-1/2 rounded-xl px-4 py-2.5 text-sm font-semibold text-white shadow-lg md:bottom-6 ${
+          className={`fixed bottom-[calc(5rem+env(safe-area-inset-bottom,0px))] left-1/2 z-50 -translate-x-1/2 rounded-xl px-4 py-2.5 text-sm font-semibold text-white shadow-lg md:bottom-6 ${
             toast.kind === 'error' ? 'bg-rose-600' : 'bg-slate-900'
           }`}
         >
