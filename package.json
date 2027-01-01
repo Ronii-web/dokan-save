@@ -6,8 +6,18 @@
   "homepage": "https://ronii-web.github.io/dokan-save/",
   "author": {
     "name": "Ronii-web & Tamal1124",
-    "email": "371449335+Ronii-web@users.noreply.github.com"
+    "email": "ryzora02@gmail.com"
   },
+  "contributors": [
+    {
+      "name": "Ronii-web",
+      "url": "https://github.com/Ronii-web"
+    },
+    {
+      "name": "Tamal Payra",
+      "url": "https://github.com/Tamal1124"
+    }
+  ],
   "type": "module",
   "main": "electron/main.cjs",
   "scripts": {
